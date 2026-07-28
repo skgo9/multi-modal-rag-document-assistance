@@ -1,0 +1,122 @@
+/* ═══════════════════════════════════════════
+   styles/chat.css  –  Chat bubbles & input
+   ═══════════════════════════════════════════ */
+
+/* ── Chat message containers ──────────────── */
+.stChatMessage {
+  background: transparent !important;
+  border: none !important;
+  padding: 0.25rem 0 !important;
+}
+
+/* User bubble */
+.stChatMessage[data-testid="stChatMessageUser"] {
+  flex-direction: row-reverse !important;
+}
+
+.stChatMessage[data-testid="stChatMessageUser"] .stMarkdown {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark)) !important;
+  color: #fff !important;
+  border-radius: var(--radius-md) var(--radius-md) var(--radius-sm) var(--radius-md) !important;
+  padding: 0.75rem 1rem !important;
+  max-width: 72% !important;
+  box-shadow: var(--shadow) !important;
+  margin-left: auto !important;
+}
+
+/* Assistant bubble */
+.stChatMessage[data-testid="stChatMessageAssistant"] .stMarkdown {
+  background: var(--bg-elevated) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-sm) var(--radius-md) var(--radius-md) var(--radius-md) !important;
+  padding: 0.75rem 1rem !important;
+  max-width: 85% !important;
+  box-shadow: var(--shadow) !important;
+}
+
+/* ── Avatar icons ─────────────────────────── */
+.stChatMessage [data-testid="chatAvatarIcon-user"] {
+  background: var(--primary) !important;
+  border-radius: 50% !important;
+}
+
+.stChatMessage [data-testid="chatAvatarIcon-assistant"] {
+  background: var(--bg-elevated) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 50% !important;
+}
+
+/* ── Chat input ───────────────────────────── */
+.stChatInputContainer {
+  border-top: 1px solid var(--border) !important;
+  padding-top: 0.75rem !important;
+  background: transparent !important;
+}
+
+.stChatInputContainer textarea {
+  background: var(--bg-elevated) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-md) !important;
+  color: var(--text-primary) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 0.95rem !important;
+  resize: none !important;
+  transition: border-color var(--transition) !important;
+}
+
+.stChatInputContainer textarea:focus {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 2px rgba(108, 99, 255, 0.2) !important;
+  outline: none !important;
+}
+
+.stChatInputContainer textarea::placeholder {
+  color: var(--text-secondary) !important;
+  opacity: 0.7;
+}
+
+/* Send button */
+.stChatInputContainer button {
+  background: var(--primary) !important;
+  border-radius: var(--radius-sm) !important;
+  border: none !important;
+  color: #fff !important;
+  transition: background var(--transition) !important;
+}
+
+.stChatInputContainer button:hover {
+  background: var(--primary-dark) !important;
+}
+
+/* ── Source expander inside chat ──────────── */
+.stChatMessage .streamlit-expanderHeader {
+  font-size: 0.78rem !important;
+  padding: 0.4rem 0.6rem !important;
+}
+
+/* ── Code blocks in chat ──────────────────── */
+.stChatMessage code {
+  background: rgba(108, 99, 255, 0.12) !important;
+  color: var(--primary-light) !important;
+  border-radius: 4px !important;
+  padding: 0.1em 0.35em !important;
+  font-size: 0.88em !important;
+}
+
+/* ── Caption / metadata text ──────────────── */
+.stChatMessage .stCaption {
+  color: var(--text-secondary) !important;
+  font-size: 0.78rem !important;
+  line-height: 1.5 !important;
+  font-style: italic;
+}
+
+/* ── Typing indicator (spinner in chat) ───── */
+.stChatMessage .stSpinner {
+  color: var(--primary-light) !important;
+}
+
+/* ── Column labels in source view ─────────── */
+.stChatMessage .stMarkdown strong {
+  color: var(--primary-light) !important;
+}

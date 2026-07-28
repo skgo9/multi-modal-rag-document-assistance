@@ -1,0 +1,131 @@
+/* ═══════════════════════════════════════════
+   styles/main.css  –  Global layout & theme
+   ═══════════════════════════════════════════ */
+
+/* ── Google Font ─────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── Root variables ───────────────────────── */
+:root {
+  --primary:        #6C63FF;
+  --primary-light:  #9D97FF;
+  --primary-dark:   #4B44CC;
+  --accent:         #FF6584;
+  --bg-base:        #0F0F1A;
+  --bg-surface:     #1A1A2E;
+  --bg-elevated:    #22223B;
+  --text-primary:   #E8E8F0;
+  --text-secondary: #9999BB;
+  --border:         rgba(108, 99, 255, 0.25);
+  --success:        #4CAF50;
+  --error:          #EF5350;
+  --radius-sm:      6px;
+  --radius-md:      12px;
+  --radius-lg:      20px;
+  --shadow:         0 4px 24px rgba(0, 0, 0, 0.4);
+  --transition:     0.2s ease;
+}
+
+/* ── Base resets ──────────────────────────── */
+html, body, [class*="css"] {
+  font-family: 'Inter', sans-serif !important;
+  color: var(--text-primary) !important;
+}
+
+/* ── Background ───────────────────────────── */
+.stApp {
+  background: linear-gradient(135deg, var(--bg-base) 0%, #16162A 100%);
+  min-height: 100vh;
+}
+
+/* ── Main header ──────────────────────────── */
+.main-header {
+  padding: 1.5rem 0 1rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.5rem;
+}
+
+.main-header h1 {
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  background: linear-gradient(90deg, var(--primary), var(--primary-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.25rem !important;
+}
+
+.main-header p {
+  color: var(--text-secondary) !important;
+  font-size: 0.95rem;
+}
+
+/* ── Empty state ──────────────────────────── */
+.empty-state {
+  text-align: center;
+  padding: 5rem 2rem;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-lg);
+  margin: 3rem auto;
+  max-width: 480px;
+}
+
+.empty-state h3 {
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+  color: var(--text-secondary);
+}
+
+/* ── Expander ─────────────────────────────── */
+.streamlit-expanderHeader {
+  background: var(--bg-elevated) !important;
+  border-radius: var(--radius-sm) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text-secondary) !important;
+  font-size: 0.85rem !important;
+}
+
+.streamlit-expanderContent {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border) !important;
+  border-top: none !important;
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm) !important;
+  padding: 0.75rem !important;
+}
+
+/* ── General Streamlit overrides ──────────── */
+.stTextInput > div > div > input,
+.stSelectbox > div > div {
+  background: var(--bg-elevated) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-sm) !important;
+  color: var(--text-primary) !important;
+}
+
+.stButton > button {
+  border-radius: var(--radius-sm) !important;
+  font-weight: 500 !important;
+  transition: all var(--transition) !important;
+}
+
+.stButton > button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(108, 99, 255, 0.3) !important;
+}
+
+/* Primary action button */
+.stButton > button[kind="primary"],
+.stButton > button:first-child {
+  background: linear-gradient(90deg, var(--primary), var(--primary-dark)) !important;
+  border: none !important;
+  color: #fff !important;
+}
+
+/* Divider */
+hr {
+  border-color: var(--border) !important;
+}

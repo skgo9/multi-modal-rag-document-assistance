@@ -1,0 +1,66 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Virtual Environments
+venv/
+env/
+.venv/
+prod_venv/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+
+# Type checking
+.mypy_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Vector DB
+chromadb/
+
+# Temporary files
+temp/
+tmp/
+
+# Uploads
+uploads/
+
+# Generated files
+chunks_export.json
+rag_results.json
+
+# SQLite
+*.sqlite3
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Misc
+.cache/
+*.bak
+*.swp

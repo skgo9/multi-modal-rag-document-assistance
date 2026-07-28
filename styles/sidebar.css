@@ -1,0 +1,118 @@
+/* ═══════════════════════════════════════════
+   styles/sidebar.css  –  Sidebar panel
+   ═══════════════════════════════════════════ */
+
+/* ── Sidebar background ───────────────────── */
+section[data-testid="stSidebar"] {
+  background: var(--bg-surface) !important;
+  border-right: 1px solid var(--border) !important;
+}
+
+section[data-testid="stSidebar"] > div:first-child {
+  padding-top: 1.5rem;
+}
+
+/* ── Sidebar header ───────────────────────── */
+.sidebar-header {
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1rem;
+}
+
+.sidebar-header h2 {
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  color: var(--primary-light) !important;
+  margin: 0 !important;
+}
+
+/* ── Section labels ───────────────────────── */
+section[data-testid="stSidebar"] h3 {
+  font-size: 0.8rem !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.08em !important;
+  color: var(--text-secondary) !important;
+  margin-bottom: 0.5rem !important;
+}
+
+/* ── DB status card ───────────────────────── */
+.db-status {
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.db-status.active {
+  background: rgba(76, 175, 80, 0.12);
+  border: 1px solid rgba(76, 175, 80, 0.35);
+  color: #A5D6A7;
+}
+
+.db-status.inactive {
+  background: rgba(239, 83, 80, 0.10);
+  border: 1px solid rgba(239, 83, 80, 0.30);
+  color: #EF9A9A;
+}
+
+.db-status small {
+  opacity: 0.8;
+  display: block;
+}
+
+/* ── Radio buttons ────────────────────────── */
+.stRadio > label {
+  color: var(--text-secondary) !important;
+  font-size: 0.82rem !important;
+}
+
+.stRadio > div {
+  gap: 0.4rem !important;
+}
+
+/* ── File uploader ────────────────────────── */
+.stFileUploader {
+  background: var(--bg-elevated) !important;
+  border: 1px dashed var(--border) !important;
+  border-radius: var(--radius-md) !important;
+  padding: 0.5rem !important;
+}
+
+.stFileUploader label {
+  color: var(--text-secondary) !important;
+  font-size: 0.82rem !important;
+}
+
+/* ── Selectbox in sidebar ─────────────────── */
+section[data-testid="stSidebar"] .stSelectbox label {
+  color: var(--text-secondary) !important;
+  font-size: 0.82rem !important;
+}
+
+/* ── Spinner ──────────────────────────────── */
+.stSpinner > div {
+  border-top-color: var(--primary) !important;
+}
+
+/* ── Success / error messages ─────────────── */
+.stSuccess {
+  background: rgba(76, 175, 80, 0.12) !important;
+  border: 1px solid rgba(76, 175, 80, 0.35) !important;
+  border-radius: var(--radius-sm) !important;
+  font-size: 0.85rem !important;
+}
+
+.stError {
+  background: rgba(239, 83, 80, 0.10) !important;
+  border: 1px solid rgba(239, 83, 80, 0.30) !important;
+  border-radius: var(--radius-sm) !important;
+  font-size: 0.85rem !important;
+}
+
+.stInfo {
+  background: rgba(108, 99, 255, 0.10) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-sm) !important;
+  font-size: 0.85rem !important;
+}
